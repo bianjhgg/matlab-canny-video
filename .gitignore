@@ -1,0 +1,25 @@
+# MATLAB 临时文件
+*.asv
+*.m~
+*.autosave
+
+# MATLAB 数据/图形文件
+*.mat
+*.fig
+*.slxc
+*.mdlpref
+*.sldd
+
+# MATLAB 代码生成
+slprj/
+codegen/
+octave-workspace
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python（混合项目时）
+__pycache__/
+*.pyc
